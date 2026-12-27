@@ -1,0 +1,84 @@
+# ============================================================================
+# 最新动态（News）—— 以后发动态只需要在 items 最上面复制粘贴 4 行！
+#
+# 快速模板（中英只写一种也能直接显示，不用强求双语）：
+#   - date: "2027.01"
+#     tag: "Paper"          # 徽章文字，颜色可选 blue / indigo / emerald / amber
+#     color: "emerald"
+#     text: "我们的论文被 XXX 录用！查看 [项目主页](https://...)"
+# ============================================================================
+
+title:
+  en: "News"
+  zh: "最新动态"
+
+subtitle:
+  en: "Recent research milestones, open-source releases, and internships"
+  zh: "近期科研进展、开源发布与实习动态"
+
+# 首页默认展示最新几条（超出部分自动折叠到「展开全部」按钮里）
+default_visible: 5
+
+items:
+  - date: "2026.07"
+    tag:
+      en: "Internship"
+      zh: "实习"
+    color: "blue"
+    text:
+      en: "Joined **Bosch Corporate Research / BCAI (Shanghai RBCN)** as an AI Research & Strategy Intern, working on map-free autonomous parking VLA harnesses and real-time multi-agent cockpit systems."
+      zh: "加入**博世中央研究院 / 博世人工智能中心（上海 RBCN / BCAI）**担任智驾研发实习生，聚焦无先验地图泊车 VLA Harness 与智能座舱多智能体交互系统。"
+
+  - date: "2026.07"
+    tag:
+      en: "Open Source"
+      zh: "开源"
+    color: "indigo"
+    text:
+      en: "**AdaScope** surpassed **125+ GitHub Stars** — explore the [interactive project page](https://grokcv.github.io/AdaScope/) and [open-source repository](https://github.com/GrokCV/AdaScope), or read the [research note](post.html?slug=2026-07-adascope-intuition)."
+      zh: "开源红外小目标检测框架 **AdaScope** 突破 **125+ GitHub Stars**！欢迎体验[在线交互项目主页](https://grokcv.github.io/AdaScope/)、[GitHub 仓库](https://github.com/GrokCV/AdaScope)或阅读[思路笔记](post.html?slug=2026-07-adascope-intuition)。"
+
+  - date: "2026.03"
+    tag:
+      en: "Research"
+      zh: "访学"
+    color: "blue"
+    text:
+      en: "Joined **VCIP Lab, Nankai University** (directed by **Prof. Ming-Ming Cheng** and **Prof. Yimian Dai**) as a Visiting Research Intern working on reinforcement-learning infrared small target detection."
+      zh: "赴**南开大学 VCIP 重点实验室**（导师：**程明明教授**、**戴一冕教授**）担任科研访问实习生，开展基于强化学习的任意分布红外小目标检测研究。"
+
+  - date: "2026"
+    tag:
+      en: "Paper"
+      zh: "论文"
+    color: "emerald"
+    text:
+      en: "**DSMOP-Drive** (co-authored with FZU RLID Lab) was accepted to **IJCNN** — decoupled safety and multi-objective RL achieving **96.25%** success in dense traffic."
+      zh: "与福州大学 RLID 实验室合作的自动驾驶安全强化学习论文 **DSMOP-Drive** 获 **IJCNN** 录用（高密度交通流成功率 **96.25%**）。"
+
+  - date: "2025"
+    tag:
+      en: "Award"
+      zh: "竞赛"
+    color: "amber"
+    text:
+      en: "Awarded **Finalist (Top 1% Globally)** in **MCM/ICM 2025**! Our [open-source solution](https://github.com/jtchen-ai/COMAP-MCM-ICM-2025) has received **50 GitHub Stars**."
+      zh: "荣获 **2025 美国大学生数学建模竞赛（MCM/ICM）特等奖提名（Finalist，全球前 1%）**，[开源解题方案](https://github.com/jtchen-ai/COMAP-MCM-ICM-2025)已获 **50 Stars**。"
+
+  - date: "2025"
+    tag:
+      en: "Paper"
+      zh: "论文"
+    color: "emerald"
+    text:
+      en: "Two first-author papers published: **URAT** in [PMLR Vol. 278 (MLIC 2025, EI)](https://proceedings.mlr.press/v278/chen25b.html) and **Space-GAIN** (Oral & **Excellent Presentation Award** at ICSTTE 2025)."
+      zh: "两篇第一作者论文发表：**URAT** 收录于 [PMLR 第 278 卷（MLIC 2025，EI 检索）](https://proceedings.mlr.press/v278/chen25b.html)，**Space-GAIN** 获 ICSTTE 2025 口头报告及**优秀报告奖**。"
+
+  - date: "2025.04"
+    tag:
+      en: "Community"
+      zh: "社区"
+    color: "indigo"
+    text:
+      en: "Founded the **RLID-Team \"New Bud\" Undergraduate Research Programme** at Fuzhou University and started sharing visual AI paper breakdowns on RedNote (**930+ followers**)."
+      zh: "在福州大学发起 **RLID-Team「新芽」本科生科研训练计划**，并同步在小红书持续更新科研方法与可视化论文解读（累计 **930+ 关注**）。"

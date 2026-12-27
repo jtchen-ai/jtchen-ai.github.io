@@ -1,0 +1,140 @@
+# ============================================================================
+# 教育背景、社区开源服务与技术栈
+# ============================================================================
+
+title:
+  en: "Education, Technical Stack & Community"
+  zh: "教育背景、技术栈与社区服务"
+
+education:
+  tag:
+    en: "Education"
+    zh: "教育背景"
+  school:
+    en: "Fuzhou University (211) & National University of Ireland, Maynooth"
+    zh: "福州大学（211）& 爱尔兰国立梅努斯大学"
+  degree:
+    en: "Dual B.Eng. in Software Engineering (Joint Program) · 2023.09 — 2027.06"
+    zh: "软件工程中外合作双学位本科 · 2023.09 — 2027.06"
+  metrics:
+    - value: "3.735 / 4.0"
+      label:
+        en: "FZU GPA (87.97 / 100)"
+        zh: "福州大学 GPA（均分 87.97）"
+    - value: "81.93 / 100"
+      label:
+        en: "Maynooth · 1st Class Hons"
+        zh: "梅努斯均分 · 预计一等荣誉"
+    - value: "IELTS 6.5"
+      label:
+        en: "English Proficiency"
+        zh: "英语能力"
+
+community:
+  tag:
+    en: "Community & Leadership"
+    zh: "社区与开源服务"
+  title:
+    en: "Undergraduate Research Mentoring & Open Science"
+    zh: "本科生科研带教与开源社区建设"
+  items:
+    - en: "**Founder, RLID-Team \"New Bud\" Research Programme (2025.04 — Present):** Mentoring junior undergraduates in RL/ML through weekly literature and experimental seminars."
+      zh: "**RLID-Team「新芽」科研训练计划发起人（2025.04 — 至今）：** 通过每周组会带领低年级本科生开展 RL/ML 文献精读、实验设计与排错训练。"
+    - en: "**Visual Research Creator (2025.04 — Present):** Translating cutting-edge AI papers into visual breakdowns & comics, reaching **930+ followers** on RedNote."
+      zh: "**科研方法与可视化论文解读创作者（2025.04 — 至今）：** 将前沿论文转化为直观图解与漫画解读，小红书累计 **930+** 关注。"
+    - en: "**LaTeX Beamer Template Co-Designer (2025.03):** Open-sourced a customized academic presentation template for group meetings and talks."
+      zh: "**学术 LaTeX Beamer 模板联合设计者（2025.03）：** 联合开发并开源面向学术报告与组会的定制化演示模板。"
+
+# 技术栈卡片（增删技能直接改列表项即可）
+skills:
+  - category:
+      en: "Agent & Memory Architecture"
+      zh: "Agent 与记忆架构"
+    items:
+      en:
+        - "VLM / VLA Harness"
+        - "ReAct"
+        - "MCP Tooling"
+        - "A2A 1.0 Delegation"
+        - "Skill Retrieval"
+        - "RAG"
+        - "Prefix Cache"
+        - "Hierarchical Working & Long-Term Memory"
+      zh:
+        - "VLM / VLA Agent Harness"
+        - "ReAct"
+        - "MCP 工具规范"
+        - "A2A 1.0 异步委派"
+        - "Skill 检索"
+        - "RAG"
+        - "Prefix Cache"
+        - "分层记忆上下文管理"
+
+  - category:
+      en: "Multimodal Cockpit & Audio"
+      zh: "多模态座舱与语音"
+    items:
+      en:
+        - "Full-Duplex Voice Interaction"
+        - "Silero VAD"
+        - "Streaming ASR / TTS"
+        - "4-Zone Cockpit Concurrency"
+        - "HTTP / SSE"
+      zh:
+        - "全双工语音交互"
+        - "Silero VAD"
+        - "ASR / TTS 流式合成"
+        - "四音区协同并发调度"
+        - "HTTP / SSE"
+
+  - category:
+      en: "RL & Computer Vision"
+      zh: "强化学习与计算机视觉"
+    items:
+      en:
+        - "PPO"
+        - "SAC"
+        - "GRPO"
+        - "TRPO"
+        - "Safe Offline RL & Diffusion Policies"
+        - "Infrared Small Target Detection"
+        - "Visual Saliency"
+        - "Kinematic Trajectory Correction"
+      zh:
+        - "PPO"
+        - "SAC"
+        - "GRPO"
+        - "TRPO"
+        - "安全离线强化学习与扩散策略"
+        - "红外小目标检测"
+        - "视觉显著性感知"
+        - "运动学轨迹修正"
+
+  - category:
+      en: "Engineering & Simulation"
+      zh: "工程与仿真开发"
+    items:
+      en:
+        - "Python"
+        - "TypeScript"
+        - "C / C++"
+        - "PyTorch"
+        - "MMDetection"
+        - "Stable-Baselines3"
+        - "OpenCV"
+        - "CARLA Simulator"
+        - "Linux"
+        - "SQLite"
+        - "LaTeX"
+      zh:
+        - "Python"
+        - "TypeScript"
+        - "C / C++"
+        - "PyTorch"
+        - "MMDetection"
+        - "Stable-Baselines3"
+        - "OpenCV"
+        - "CARLA 仿真平台"
+        - "Linux"
+        - "SQLite"
+        - "LaTeX"

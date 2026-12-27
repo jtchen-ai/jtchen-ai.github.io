@@ -1,0 +1,127 @@
+# ============================================================================
+# 个人信息与首页总配置（改完保存推送即可自动更新网站）
+# 小提示：所有支持双语的字段都可以写 en / zh；偷懒时也可以直接写成一行纯文字！
+# 文本里支持直接写 Markdown：**加粗**、*斜体*、[链接文字](https://...)
+# ============================================================================
+
+site:
+  brand_initials: "JC"
+  brand_name: "Jingtang Chen"
+  title: "Jingtang Chen (陈竟镗) — AI Research & Autonomous Driving"
+  description: "Jingtang Chen (陈竟镗) — AI Research Intern at Bosch Corporate Research (BCAI/RBCN), former Visiting Researcher at Nankai University VCIP (Prof. Ming-Ming Cheng's group, AdaScope), and Software Engineering undergraduate at Fuzhou University & Maynooth University."
+  url: "https://jtchen-ai.github.io/"
+  og_image: "https://jtchen-ai.github.io/assets/img/adascope-preview.webp"
+  footer_note:
+    en: "Jingtang Chen (陈竟镗) · Updated December 2026"
+    zh: "陈竟镗 (Jingtang Chen) · 更新于 2026 年 12 月"
+  footer_links:
+    - label: "Email"
+      url: "mailto:jtchen_ai@163.com"
+    - label: "GitHub"
+      url: "https://github.com/jtchen-ai"
+    - label: "ORCID"
+      url: "https://orcid.org/0009-0003-5287-3671"
+    - label: "AdaScope"
+      url: "https://grokcv.github.io/AdaScope/"
+
+# 各板块显示开关（改为 false 可一键隐藏对应板块及导航入口）
+sections:
+  news: true
+  experience: true
+  research: true
+  publications: true
+  blogs: true
+  honors: true
+  background: true
+
+# 顶部 Hero 个人名片
+hero:
+  portrait: "./assets/img/portrait.jpg"
+  portrait_alt: "Portrait of Jingtang Chen"
+  location:
+    en: "Shanghai · Fuzhou"
+    zh: "上海 · 福州"
+  status:
+    en: "AI Research Intern · Bosch Corporate Research (Shanghai RBCN / BCAI)"
+    zh: "智驾研发实习生 · 博世中央研究院（上海 RBCN / BCAI）"
+  name_en: "Jingtang Chen"
+  name_zh: "陈竟镗"
+  tagline:
+    en: "Embodied Autonomous Driving Agents, Memory Architectures & Reinforcement-Learning Perception"
+    zh: "具身智能驾驶 Agent、分层记忆架构与强化学习视觉感知"
+
+  # 个人简介段落（想加段或改字直接改下面列表，用 **文字** 即可加粗）
+  bios:
+    - en: "I am a final-year Software Engineering undergraduate in the joint program between **Fuzhou University (211)** and the **National University of Ireland, Maynooth** (Class of 2027). Currently, I work as an AI Research & Strategy Intern at **Bosch Corporate Research / BCAI (Shanghai RBCN)**, building map-free autonomous parking VLA harnesses and real-time multi-agent cockpit systems."
+      zh: "我是**福州大学（211）**与**爱尔兰国立梅努斯大学**联合培养软件工程 2027 届本科生。目前于**博世中央研究院 / 博世人工智能中心（上海 RBCN / BCAI）**担任智驾研发实习生，聚焦无先验地图泊车 VLA Harness 与智能座舱实时多智能体交互系统研发。"
+    - en: "Previously, I was a Visiting Research Intern at **VCIP, Nankai University** (directed by **Prof. Ming-Ming Cheng** and **Prof. Yimian Dai**), where I led the open-source infrared detection framework **AdaScope (125+ ★)**. I also conduct safe reinforcement learning research at the **RLID Lab, Fuzhou University** with **Prof. Yuanlong Yu** and **Prof. Mingjian Fu**."
+      zh: "此前我在**南开大学·天津市视觉计算与智能感知重点实验室（VCIP）**担任科研访问实习生（导师：**程明明教授**、**戴一冕教授**），独立一作完成开源红外小目标检测框架 **AdaScope（125+ ★）**；同时在**福州大学 RLID 实验室**（导师：**于元隆教授**、**傅明建教授**）开展安全强化学习研究。"
+
+  # 快捷按钮（icon 支持: mail / github / globe / link）
+  actions:
+    - label: "jtchen_ai@163.com"
+      url: "mailto:jtchen_ai@163.com"
+      icon: "mail"
+      primary: true
+    - label: "GitHub"
+      url: "https://github.com/jtchen-ai"
+      icon: "github"
+    - label:
+        en: "AdaScope Page"
+        zh: "AdaScope 项目主页"
+      url: "https://grokcv.github.io/AdaScope/"
+      icon: "globe"
+    - label: "ORCID"
+      url: "https://orcid.org/0009-0003-5287-3671"
+
+# Hero 底部 4 张核心亮点速览卡（badge_color 支持: blue / indigo / emerald / amber）
+highlights:
+  - href: "#experience"
+    kicker:
+      en: "Bosch Research"
+      zh: "博世中央研究院"
+    badge: "BCAI · RBCN"
+    badge_color: "blue"
+    value:
+      en: "VLA & Cockpit Agents"
+      zh: "智驾 VLA 与座舱 Agent"
+    sub:
+      en: "−61.2% tokens · +33% pathfinding"
+      zh: "峰值 Token −61.2% · 寻路 +33%"
+
+  - href: "#research"
+    kicker:
+      en: "Nankai VCIP"
+      zh: "南开大学 VCIP"
+    badge: "125+ ★"
+    badge_color: "indigo"
+    value: "AdaScope"
+    sub:
+      en: "Prof. Ming-Ming Cheng's group"
+      zh: "程明明教授课题组 · 独立一作"
+
+  - href: "#publications"
+    kicker:
+      en: "Publications"
+      zh: "学术成果"
+    badge:
+      en: "4 First-Author"
+      zh: "4 篇第一作者"
+    badge_color: "emerald"
+    value:
+      en: "7 Research Papers"
+      zh: "7 篇学术论文"
+    sub: "TGRS · ICML · IJCNN · PMLR"
+
+  - href: "#honors"
+    kicker:
+      en: "Competitions"
+      zh: "学科竞赛"
+    badge: "Top 1%"
+    badge_color: "amber"
+    value:
+      en: "MCM/ICM Finalist"
+      zh: "美赛 Finalist"
+    sub:
+      en: "Huawei Ascend Bronze · 8 Awards"
+      zh: "华为昇腾铜奖 · 8 项荣誉"

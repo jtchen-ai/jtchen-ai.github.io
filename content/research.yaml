@@ -1,0 +1,95 @@
+# ============================================================================
+# 学术科研经历（支持 spotlights 图文旗舰展示卡 + labs 多项目实验室卡片）
+# ============================================================================
+
+title:
+  en: "Academic Research"
+  zh: "学术科研经历"
+
+subtitle:
+  en: "Nankai University VCIP (Prof. Ming-Ming Cheng's Group) & Fuzhou University RLID Lab"
+  zh: "南开大学程明明教授团队（VCIP）与 福州大学 RLID 实验室"
+
+period: "2025 — 2026"
+
+# 旗舰图文展示卡（带右侧大图预览）
+spotlights:
+  - tag:
+      en: "Nankai University · VCIP Lab"
+      zh: "南开大学 · VCIP 重点实验室"
+    tag_color: "blue"
+    dates:
+      en: "2026.03 — 2026.07 · Tianjin"
+      zh: "2026.03 — 2026.07 · 天津"
+    advisors:
+      en: "Visiting Research Intern · Directed by **Prof. Ming-Ming Cheng** & **Prof. Yimian Dai**"
+      zh: "科研访问实习生 · 导师：**程明明教授（Prof. Ming-Ming Cheng）**、**戴一冕教授**"
+    heading: "AdaScope: Beyond the Sparsity Assumption"
+    summary:
+      en: "First-author open-source visual RL detection framework rethinking coarse-to-fine localization and context allocation for arbitrary-distribution infrared small targets."
+      zh: "独立一作完成开源视觉强化学习检测框架 AdaScope（125+ Stars），重构任意分布红外小目标场景下的粗到细定位与上下文配置范式。"
+    kpis:
+      - value: "0.602"
+        label: "DenseSIRST mAP₅₀"
+      - value: "0.732"
+        label: "Recall₅₀"
+      - value: "125+ ★"
+        label: "GitHub Open Source"
+    bullets:
+      - en: "**Arbitrary-Distribution IRSTD & Cluster Degree:** Formalized the task and proposed *Cluster Degree (CD)* to stratify sparse, loose, and crowded scenes."
+        zh: "**新任务定义与聚集度指标：** 形式化任意分布红外小目标检测任务，提出 *Cluster Degree（CD）* 定量刻画稀疏到密集的目标分布。"
+      - en: "**GEDM + ARFR Decoupling:** Replaced fragile boundary fitting with C5 semantic existence classification and RL-driven observation scope refinement rewarded by downstream detection gain."
+        zh: "**GEDM + ARFR 异步解耦：** 用高层 C5 语义存在性分类替代脆弱边界拟合，并以下游检测增益驱动强化学习自适应探索最优背景感受野。"
+      - en: "**Unified RL Generality:** Integrated PPO, SAC, GRPO, and TRPO adapters, delivering **+8–10%+** plug-and-play mAP gains across mainstream detectors."
+        zh: "**多策略统一与即插即用：** 统一适配 PPO、SAC、GRPO、TRPO 策略，接入主流检测器使 mAP 普遍提升 **8%–10%+**。"
+    actions:
+      - label:
+          en: "Interactive Project Page"
+          zh: "在线交互项目主页"
+        url: "https://grokcv.github.io/AdaScope/"
+        primary: true
+      - label:
+          en: "GitHub Repository (125★)"
+          zh: "GitHub 开源仓库 (125★)"
+        url: "https://github.com/GrokCV/AdaScope"
+    media:
+      image: "./assets/img/adascope-preview.webp"
+      alt: "AdaScope motivation and framework overview"
+      url: "https://grokcv.github.io/AdaScope/"
+      caption:
+        en: "GEDM spatial existence + ARFR adaptive scope"
+        zh: "GEDM 空间存在性 + ARFR 自适应视野"
+      cta:
+        en: "Open Demo"
+        zh: "打开演示"
+
+# 实验室多项目卡片
+labs:
+  - tag:
+      en: "Fuzhou University · RLID Lab"
+      zh: "福州大学 · RLID 实验室"
+    tag_color: "emerald"
+    dates: "2025 — 2026 · Fuzhou"
+    advisors:
+      en: "Research Assistant · Directed by **Prof. Yuanlong Yu** & **Prof. Mingjian Fu** (NSFC Fujian Grant 2026J001253)"
+      zh: "科研助理 · 导师：**于元隆教授**、**傅明建教授**（福建省自然科学基金面上项目 2026J001253）"
+    chips: ["Drive-MLA", "DSMOP-Drive", "DiDrive", "Dynamic-TD3"]
+    projects:
+      - title:
+          en: "Drive-MLA (Submitting to ICML)"
+          zh: "Drive-MLA（投稿 ICML）"
+        desc:
+          en: "Lightweight Cross-Modal Focusing (**1.5× FPS**) + Qwen3/CLIP dynamic semantic rewards (IGDR), boosting CARLA route completion by **+45%** with zero collisions."
+          zh: "跨模态轻量聚焦（推理 **1.5× FPS**）+ 基于 Qwen3/CLIP 的动态语义奖励（IGDR），CARLA 路线完成率提升 **+45%** 且实现零碰撞。"
+      - title:
+          en: "DSMOP-Drive (IJCNN) & DiDrive"
+          zh: "DSMOP-Drive（IJCNN 录用）与 DiDrive"
+        desc:
+          en: "Decoupled safety multi-objective RL (**96.25%** dense-traffic success) and risk-aware offline diffusion policies against OOD actions (**83%** success with 60 dynamic vehicles)."
+          zh: "解耦安全多目标优化（高密度交通成功率 **96.25%**）与防 OOD 动作的分层扩散离线策略（60 辆动态车成功率 **83%**）。"
+      - title:
+          en: "Dynamic-TD3 (PAG-KF)"
+          zh: "Dynamic-TD3（PAG-KF）"
+        desc:
+          en: "Physics-Aware Gated Kalman Filter fusing kinematic priors with neural predictions, reducing adversarial UAV navigation time from **247.42 s to 139.79 s**."
+          zh: "物理感知门控卡尔曼滤波融合运动学先验与神经网络抑制噪声，强对抗无人机导航耗时由 **247.42 s 降至 139.79 s**。"

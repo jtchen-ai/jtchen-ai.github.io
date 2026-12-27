@@ -1,0 +1,105 @@
+# ============================================================================
+# 竞赛与荣誉奖项（top: true 会置顶大卡片展示，top: false 自动双列整齐排布）
+# ============================================================================
+
+title:
+  en: "Competitions & Honors"
+  zh: "竞赛与荣誉奖项"
+
+subtitle:
+  en: "International modeling, Ascend AI innovation, and collegiate computing awards"
+  zh: "国际数学建模、华为昇腾 AI 创新及多项区域/省级计算机竞赛获奖"
+
+items:
+  - top: true
+    rank:
+      en: "Finalist (Top 1% Globally)"
+      zh: "特等奖提名 (全球前 1%)"
+    name:
+      en: "Mathematical Contest in Modeling / Interdisciplinary Contest in Modeling (MCM/ICM)"
+      zh: "美国大学生数学建模竞赛（MCM/ICM）"
+    sub:
+      en: "COMAP International Competition, 2025"
+      zh: "COMAP 国际大学生数学建模竞赛，2025"
+    link:
+      url: "https://github.com/jtchen-ai/COMAP-MCM-ICM-2025"
+      label:
+        en: "Open-Source Solution (50★)"
+        zh: "开源方案 (50★)"
+
+  - top: true
+    rank:
+      en: "Bronze Award"
+      zh: "华东赛区铜奖"
+    name:
+      en: "Huawei Ascend AI Innovation Contest"
+      zh: "华为 Ascend AI 创新大赛"
+    sub:
+      en: "East China Division"
+      zh: "华东赛区"
+
+  - top: false
+    rank:
+      en: "Third Prize"
+      zh: "华东赛区三等奖"
+    name:
+      en: "China Collegiate Computing Contest (C4) — AI Creative Competition"
+      zh: "中国高校计算机大赛人工智能创意赛"
+    sub:
+      en: "East China Division"
+      zh: "华东赛区"
+
+  - top: false
+    rank:
+      en: "Third Prize"
+      zh: "东部赛区三等奖"
+    name:
+      en: "China Students Service Outsourcing Innovation & Entrepreneurship Competition"
+      zh: "中国大学生服务外包创新创业大赛"
+    sub:
+      en: "Eastern Region"
+      zh: "东部赛区"
+
+  - top: false
+    rank:
+      en: "Second Prize"
+      zh: "福建省二等奖"
+    name:
+      en: "China Computing Design Competition"
+      zh: "中国大学生计算机设计大赛"
+    sub:
+      en: "Fujian Province"
+      zh: "福建赛区"
+
+  - top: false
+    rank:
+      en: "Third Prize"
+      zh: "三等奖"
+    name:
+      en: "Strait University Students Artificial Intelligence Innovation Competition"
+      zh: "海峡两岸大学生人工智能创新大赛"
+    sub:
+      en: "Regional Final"
+      zh: "区域决赛"
+
+  - top: false
+    rank:
+      en: "Third Prize"
+      zh: "福建省三等奖"
+    name:
+      en: "Cross-Strait and Hong Kong-Macao College Student Computer Innovation Competition"
+      zh: "海峡两岸暨港澳大学生计算机创新作品赛"
+    sub:
+      en: "Fujian Province"
+      zh: "福建赛区"
+
+  - top: false
+    rank:
+      en: "Scholarships & Campus"
+      zh: "校级荣誉与奖学金"
+    name:
+      en: "Fuzhou University Comprehensive Scholarship (Multiple) & Software Design Competition Third Prize"
+      zh: "福州大学综合奖学金三等奖（多次）及软件设计竞赛三等奖"
+    sub:
+      en: "Fuzhou University"
+      zh: "福州大学"

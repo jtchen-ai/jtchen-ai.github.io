@@ -1,0 +1,91 @@
+# ============================================================================
+# 工业界实习经历（以后新增实习，只需在 organizations 列表顶部追加一段即可）
+# ============================================================================
+
+title:
+  en: "Industry Research — Bosch"
+  zh: "工业界研发实习 — 博世"
+
+subtitle:
+  en: "Autonomous Driving VLA Harnesses & Multi-Agent Intelligent Cockpit Systems"
+  zh: "无先验地图指令泊车 VLA Harness 与智能座舱高并发多智能体交互优化"
+
+period:
+  en: "2026.07 — Present"
+  zh: "2026.07 — 至今"
+
+organizations:
+  - mark: "B"
+    mark_style: "bosch"
+    name:
+      en: "Bosch Corporate Research & Bosch Center for AI (BCAI)"
+      zh: "博世中央研究院 · 智驾研发实习（上海 RBCN / BCAI）"
+    role:
+      en: "AI Research & Strategy Intern · Autonomous Driving & Intelligent Cockpit · Shanghai (RBCN)"
+      zh: "AI 智能座舱与自动驾驶大模型算法实习生"
+    tags: ["ParkingVLA", "MCP", "A2A 1.0", "CARLA"]
+
+    projects:
+      - tag:
+          en: "Project I · Autonomous Driving"
+          zh: "项目一 · 自动驾驶导航"
+        tag_color: "blue"
+        title:
+          en: "Map-Free Instruction-Driven Navigation Agent (Agentic Parking)"
+          zh: "Map-free 指令导航 Agent（Agentic Parking / ParkingVLA）"
+        summary:
+          en: "Built the ParkingVLA Harness for Bosch CR's map-free underground garage parking system, bridging VLM semantic reasoning and 3D physical constraints from open-ended natural-language instructions."
+          zh: "参与博世 CR Agentic Parking 项目，独立开发 ParkingVLA Harness 桥接 VLM 语义推理与三维物理约束，面向无先验地图地下车库实现自然语言指令泊车导航。"
+        kpis:
+          - value: "−61.2%"
+            label:
+              en: "Peak Token"
+              zh: "单步峰值 Token"
+          - value: "+33%"
+            label:
+              en: "Pathfinding"
+              zh: "寻路成功率"
+          - value: "+16.7%"
+            label:
+              en: "Long-Horizon"
+              zh: "长程路线成功率"
+          - value: "−16.7%"
+            label:
+              en: "Collisions"
+              zh: "碰撞率下降"
+        bullets:
+          - en: "**Progressive On-Demand Memory:** Layered context disclosure resolves token bloat and clue forgetting, reducing peak per-step token consumption by **61.2%** and lifting pathfinding success by **33%**."
+            zh: "**渐进式记忆检索：** 按需分层披露上下文缓解上下文污染与长程遗忘，单步峰值 Token 消耗降低 **61.2%**，寻路成功率提升 **33%**。"
+          - en: "**Saliency-Guided Visual Perception:** Clue-mining visual harness counters VLM misses on tiny signs and landmarks, boosting long-horizon route success by **16.7%**."
+            zh: "**显著性视觉感知 Harness：** 针对 VLM 漏检微小标志线索的问题设计视觉显著性线索挖掘机制，长程路线成功率提升 **16.7%**。"
+          - en: "**Pre-Execution ReAct Trajectory Correction:** Iterative risk verification via MCP tools paired with a waypoint data flywheel lowers collisions by **16.7%**."
+            zh: "**发车前 ReAct 轨迹修正与航点飞轮：** 基于 MCP 工具构建迭代风险排查闭环并部署航点预测模型，碰撞率降低 **16.7%**。"
+          - en: "**CARLA Map-Free Benchmark:** Modeled complex North American & Chinese underground garages (numbered bays & landmark parking), achieving **100%** success on selected core tasks."
+            zh: "**CARLA 无图地库测试基准：** 围绕北美与中国真实复杂地库构建编号车位与地标泊车评测任务，核心选定任务成功率 **100%**。"
+
+      - tag:
+          en: "Project II · Intelligent Cockpit"
+          zh: "项目二 · 智能座舱交互"
+        tag_color: "indigo"
+        title:
+          en: "Intelligent Cockpit Real-Time Multi-Agent Interaction Harness"
+          zh: "智能座舱实时多智能体交互 Harness 优化"
+        summary:
+          en: "Designed Harness-layer memory architecture, concurrent command scheduling, and tool-surface isolation for responsive multimodal cockpit interaction."
+          zh: "面向车载智能座舱高并发语音与多模态场景，围绕 Harness 层开展记忆上下文组织、高并发调度与工具隔离架构设计。"
+        arch_pills:
+          - en: "Hierarchical Memory"
+            zh: "分层记忆上下文"
+          - en: "4-Zone Concurrency"
+            zh: "四音区高并发调度"
+          - en: "MCP Tool Isolation"
+            zh: "MCP 工具面隔离"
+          - en: "A2A 1.0 Delegation"
+            zh: "A2A 1.0 异步委派"
+        bullets:
+          - en: "**Hierarchical Memory Context:** Separates live working memory (vehicle state, events, current session) from explicit & VLM-inferred long-term preferences to prevent context erosion and miswrites."
+            zh: "**分层记忆架构：** 拆分实时更新车况与对话的「工作记忆」和由显式记录 + VLM 整合推测构成的「长程偏好记忆」，彻底避免上下文侵蚀与偏好误写。"
+          - en: "**4-Zone Concurrency Orchestration:** Central task consolidation and dispatch coordinator preventing concurrent cross-seat command overwrites and miscontrol."
+            zh: "**四音区高并发指令整合：** 提出中央模型任务整合与派发机制，消除并发语音覆盖与误控，实现跨座对应与上下文继承。"
+          - en: "**MCP Isolation & A2A 1.0 Async Delegation:** Splits mutually exclusive foreground/background MCP tool whitelists and delegates slow tasks via **A2A 1.0** into isolated contexts with periodic status callbacks."
+            zh: "**MCP 工具隔离与 A2A 1.0 异步委派：** 切分互斥前后台 MCP 工具白名单，长程慢任务按 **A2A 1.0** 异步委派至独立上下文执行并定时回调主模型。"
