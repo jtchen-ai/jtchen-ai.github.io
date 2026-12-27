@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jingtang Chen (陈竟镗) — Embodied AI, Autonomous Driving &amp; Computer Vision</title>
+  <meta name="description" content="Personal academic homepage of Jingtang Chen (陈竟镗): AI Research Intern at Bosch Corporate Research (BCAI/RBCN), former Visiting Researcher at Nankai University VCIP (Prof. Ming-Ming Cheng's group, AdaScope), and Software Engineering undergraduate at Fuzhou University &amp; Maynooth University." />
+
+  <meta property="og:type" content="profile" />
+  <meta property="og:title" content="Jingtang Chen (陈竟镗)" />
+  <meta property="og:description" content="Embodied Autonomous Driving Agents at Bosch Research, Infrared Vision (AdaScope) at Nankai VCIP, and Safe Reinforcement Learning." />
+  <meta property="og:image" content="https://jtchen-ai.github.io/assets/img/adascope-preview.webp" />
+  <meta property="og:url" content="https://jtchen-ai.github.io/" />
+
+  <link rel="icon" type="image/svg+xml" href="./assets/img/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&family=IBM+Plex+Serif:wght@500;600&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./assets/css/styles.css" />
+</head>
+<body>
+  <!-- Compact Mobile Header (shown < 920px) -->
+  <header class="mobile-bar">
+    <div class="mobile-bar-inner">
+      <a href="#about" class="mobile-brand">Jingtang Chen</a>
+      <div class="mobile-bar-actions">
+        <div class="lang-toggle" role="group" aria-label="Language switch">
+          <button type="button" class="lang-btn is-active" data-lang-btn="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang-btn="zh" aria-pressed="false">中文</button>
+        </div>
+        <button type="button" class="menu-toggle" id="mobileMenuBtn" aria-label="Toggle navigation" aria-expanded="false">
+          <span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <nav class="mobile-nav" id="mobileNav" hidden aria-label="Mobile navigation">
+      <a href="#about" data-i18n="nav.about">About</a>
+      <a href="#bosch" data-i18n="nav.bosch">Bosch Research</a>
+      <a href="#nankai" data-i18n="nav.nankai">Nankai VCIP</a>
+      <a href="#publications" data-i18n="nav.publications">Publications</a>
+      <a href="#competitions" data-i18n="nav.competitions">Competitions</a>
+      <a href="#education" data-i18n="nav.education">Education &amp; Service</a>
+    </nav>
+  </header>
+
+  <div class="page-frame">
+    <!-- Sticky Architectural Left Rail -->
+    <aside class="rail" aria-label="Profile and navigation">
+      <div class="rail-inner">
+        <div class="portrait-wrap">
+          <img src="./assets/img/portrait.jpg" alt="Portrait of Jingtang Chen" width="240" height="320" fetchpriority="high" />
+        </div>
+
+        <div class="identity">
+          <h1 class="name-en">Jingtang Chen</h1>
+          <p class="name-zh">陈竟镗</p>
+          <p class="role-line" data-i18n="rail.role">AI Research Intern, Bosch Corporate Research</p>
+          <p class="affil-line" data-i18n="rail.affil">B.Eng. Software Engineering, Fuzhou University &amp; Maynooth University</p>
+        </div>
+
+        <div class="rail-lang">
+          <div class="lang-toggle" role="group" aria-label="Language switch">
+            <button type="button" class="lang-btn is-active" data-lang-btn="en" aria-pressed="true">EN</button>
+            <button type="button" class="lang-btn" data-lang-btn="zh" aria-pressed="false">中文</button>
+          </div>
+        </div>
+
+        <nav class="rail-nav" aria-label="Section index">
+          <a href="#about" class="rail-link is-active" data-nav="about" data-i18n="nav.about">About</a>
+          <a href="#bosch" class="rail-link" data-nav="bosch" data-i18n="nav.bosch">Bosch Research</a>
+          <a href="#nankai" class="rail-link" data-nav="nankai" data-i18n="nav.nankai">Nankai VCIP</a>
+          <a href="#publications" class="rail-link" data-nav="publications" data-i18n="nav.publications">Publications</a>
+          <a href="#competitions" class="rail-link" data-nav="competitions" data-i18n="nav.competitions">Competitions</a>
+          <a href="#education" class="rail-link" data-nav="education" data-i18n="nav.education">Education &amp; Service</a>
+        </nav>
+
+        <div class="rail-links">
+          <a href="mailto:jtchen_ai@163.com" class="contact-link">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><polyline points="3 7 12 13 21 7"/></svg>
+            <span>jtchen_ai@163.com</span>
+          </a>
+          <a href="https://github.com/jtchen-ai" target="_blank" rel="noopener noreferrer" class="contact-link">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12a11.5 11.5 0 0 0 7.86 10.92c.58.11.79-.25.79-.55v-2.16c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a10.96 10.96 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.83 1.19 3.09 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.13v3.16c0 .31.21.67.8.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+            <span>github.com/jtchen-ai</span>
+          </a>
+          <a href="https://orcid.org/0009-0003-5287-3671" target="_blank" rel="noopener noreferrer" class="contact-link">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><line x1="8.5" y1="10" x2="8.5" y2="16"/><circle cx="8.5" cy="7.5" r="0.7" fill="currentColor"/><path d="M12 10h2.2a3 3 0 0 1 0 6H12v-6z"/></svg>
+            <span>ORCID 0009-0003-5287-3671</span>
+          </a>
+          <a href="https://grokcv.github.io/AdaScope/" target="_blank" rel="noopener noreferrer" class="contact-link">
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="12" cy="12" r="3"/><line x1="3" y1="12" x2="7" y2="12"/><line x1="17" y1="12" x2="21" y2="12"/></svg>
+            <span data-i18n="rail.adascopeLink">AdaScope Project Page</span>
+          </a>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Editorial Folio -->
+    <main class="folio">
+      <!-- Opening Statement -->
+      <section class="folio-section folio-opening" id="about">
+        <div class="live-status">
+          <span class="signal-dot" aria-hidden="true"></span>
+          <span data-i18n="about.status">Currently interning at Bosch Corporate Research (Shanghai RBCN / BCAI)</span>
+        </div>
+
+        <p class="opening-headline" data-i18n="about.headline">
+          Building embodied driving agents, memory architectures, and reinforcement-learning perception systems that hold up under real physical constraints.
+        </p>
+
+        <div class="prose-block">
+          <p data-i18n-html="about.bio1"></p>
+          <p data-i18n-html="about.bio2"></p>
+        </div>
+
+        <div class="themes-grid">
+          <div class="theme-col">
+            <h3 data-i18n="about.theme1Title">Embodied Driving Agents</h3>
+            <p data-i18n="about.theme1Desc"></p>
+          </div>
+          <div class="theme-col">
+            <h3 data-i18n="about.theme2Title">Infrared Small Target Vision</h3>
+            <p data-i18n="about.theme2Desc"></p>
+          </div>
+          <div class="theme-col">
+            <h3 data-i18n="about.theme3Title">Safe Reinforcement Learning</h3>
+            <p data-i18n="about.theme3Desc"></p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Flagship Industry Experience: Bosch Research -->
+      <section class="folio-section" id="bosch">
+        <div class="section-header">
+          <h2 data-i18n="bosch.sectionTitle">Industry Research — Bosch</h2>
+          <span class="section-date" data-i18n="bosch.period">July 2026 — Present</span>
+        </div>
+
+        <article class="dossier dossier--bosch">
+          <div class="dossier-head">
+            <div>
+              <h3 class="dossier-org" data-i18n="bosch.org">Bosch Corporate Research &amp; Bosch Center for AI (BCAI)</h3>
+              <p class="dossier-role" data-i18n="bosch.role">AI Research &amp; Strategy Intern, Autonomous Driving &amp; Intelligent Cockpit — Shanghai (RBCN)</p>
+            </div>
+          </div>
+
+          <!-- Project I: Agentic Parking -->
+          <div class="subproject">
+            <div class="subproject-head">
+              <h4 data-i18n="bosch.p1Title">Map-Free Instruction-Driven Navigation Agent (Agentic Parking / ParkingVLA)</h4>
+            </div>
+            <p class="subproject-summary" data-i18n="bosch.p1Summary"></p>
+
+            <div class="metric-ledger">
+              <div class="metric-row">
+                <div class="metric-stat">−61.2% / +33%</div>
+                <div class="metric-detail" data-i18n-html="bosch.p1M1"></div>
+              </div>
+              <div class="metric-row">
+                <div class="metric-stat">+16.7%</div>
+                <div class="metric-detail" data-i18n-html="bosch.p1M2"></div>
+              </div>
+              <div class="metric-row">
+                <div class="metric-stat">−16.7%</div>
+                <div class="metric-detail" data-i18n-html="bosch.p1M3"></div>
+              </div>
+              <div class="metric-row">
+                <div class="metric-stat">100%</div>
+                <div class="metric-detail" data-i18n-html="bosch.p1M4"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project II: Intelligent Cockpit Harness -->
+          <div class="subproject subproject--second">
+            <div class="subproject-head">
+              <h4 data-i18n="bosch.p2Title">Intelligent Cockpit Real-Time Multi-Agent Interaction Harness</h4>
+            </div>
+            <p class="subproject-summary" data-i18n="bosch.p2Summary"></p>
+
+            <ul class="clean-list">
+              <li data-i18n-html="bosch.p2B1"></li>
+              <li data-i18n-html="bosch.p2B2"></li>
+              <li data-i18n-html="bosch.p2B3"></li>
+            </ul>
+          </div>
+        </article>
+      </section>
+
+      <!-- Flagship Academic Research: Nankai University VCIP (AdaScope) -->
+      <section class="folio-section" id="nankai">
+        <div class="section-header">
+          <h2 data-i18n="nankai.sectionTitle">Academic Research — Nankai VCIP &amp; FZU RLID</h2>
+          <span class="section-date" data-i18n="nankai.period">2025 — 2026</span>
+        </div>
+
+        <!-- Nankai VCIP Spotlight -->
+        <article class="dossier dossier--nankai">
+          <div class="nankai-layout">
+            <div class="nankai-copy">
+              <div class="org-meta-row">
+                <strong data-i18n="nankai.org">Nankai University, VCIP Lab (Tianjin)</strong>
+                <span class="muted-date" data-i18n="nankai.dates">March 2026 — July 2026</span>
+              </div>
+              <p class="advisor-line" data-i18n-html="nankai.advisors"></p>
+
+              <h3 class="spotlight-title">AdaScope: Arbitrary-Distribution Infrared Small Target Detection</h3>
+              <p class="subproject-summary" data-i18n="nankai.summary"></p>
+
+              <ul class="clean-list">
+                <li data-i18n-html="nankai.b1"></li>
+                <li data-i18n-html="nankai.b2"></li>
+                <li data-i18n-html="nankai.b3"></li>
+              </ul>
+
+              <div class="action-links">
+                <a href="https://grokcv.github.io/AdaScope/" target="_blank" rel="noopener noreferrer" class="btn-solid" data-i18n="nankai.btnPage">Interactive Project Page</a>
+                <a href="https://github.com/GrokCV/AdaScope" target="_blank" rel="noopener noreferrer" class="btn-quiet" data-i18n="nankai.btnCode">GitHub Code (125 Stars)</a>
+              </div>
+            </div>
+
+            <div class="nankai-visual">
+              <a href="https://grokcv.github.io/AdaScope/" target="_blank" rel="noopener noreferrer" class="preview-frame" aria-label="Open AdaScope interactive project page">
+                <img src="./assets/img/adascope-preview.webp" alt="AdaScope core motivation: GEDM spatial existence and ARFR adaptive scope" width="2000" height="1115" loading="lazy" />
+                <span class="preview-caption" data-i18n="nankai.previewCap">AdaScope paradigm: GEDM existence reasoning + ARFR adaptive scope</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- FZU RLID Lab Secondary Block -->
+        <article class="dossier dossier--rlid">
+          <div class="org-meta-row">
+            <strong data-i18n="rlid.org">Fuzhou University, RLID Lab (Fuzhou)</strong>
+            <span class="muted-date" data-i18n="rlid.dates">2025 — 2026</span>
+          </div>
+          <p class="advisor-line" data-i18n-html="rlid.advisors"></p>
+          <p class="subproject-summary" data-i18n="rlid.summary"></p>
+          <ul class="clean-list">
+            <li data-i18n-html="rlid.b1"></li>
+            <li data-i18n-html="rlid.b2"></li>
+            <li data-i18n-html="rlid.b3"></li>
+          </ul>
+        </article>
+      </section>
+
+      <!-- Selected Publications -->
+      <section class="folio-section" id="publications">
+        <div class="section-header section-header--wrap">
+          <h2 data-i18n="pub.sectionTitle">Selected Publications</h2>
+          <div class="filter-bar" id="pubFilters" role="tablist" aria-label="Filter publications">
+            <button type="button" class="filter-tab is-active" data-pub-filter="all" role="tab" aria-selected="true" data-i18n="pub.filterAll">All (7)</button>
+            <button type="button" class="filter-tab" data-pub-filter="first" role="tab" aria-selected="false" data-i18n="pub.filterFirst">First Author (4)</button>
+            <button type="button" class="filter-tab" data-pub-filter="driving" role="tab" aria-selected="false" data-i18n="pub.filterDriving">Autonomous Driving</button>
+            <button type="button" class="filter-tab" data-pub-filter="vision-rl" role="tab" aria-selected="false" data-i18n="pub.filterVision">Vision &amp; RL</button>
+          </div>
+        </div>
+
+        <div class="pub-list" id="pubList"></div>
+      </section>
+
+      <!-- Competitions & Honors -->
+      <section class="folio-section" id="competitions">
+        <div class="section-header">
+          <h2 data-i18n="comp.sectionTitle">Competitions &amp; Honors</h2>
+        </div>
+
+        <div class="awards-ledger" id="awardsLedger"></div>
+      </section>
+
+      <!-- Education, Technical Stack & Community -->
+      <section class="folio-section" id="education">
+        <div class="section-header">
+          <h2 data-i18n="edu.sectionTitle">Education, Skills &amp; Community</h2>
+        </div>
+
+        <div class="edu-block">
+          <div class="org-meta-row">
+            <strong data-i18n="edu.school">Fuzhou University (211) &amp; National University of Ireland, Maynooth</strong>
+            <span class="muted-date">2023.09 — 2027.06</span>
+          </div>
+          <p class="edu-degree" data-i18n="edu.degree">Dual B.Eng. in Software Engineering (Joint Program)</p>
+          <p class="edu-stats" data-i18n="edu.stats"></p>
+        </div>
+
+        <div class="skills-ledger" id="skillsLedger"></div>
+
+        <div class="service-block">
+          <h3 class="sub-heading" data-i18n="edu.serviceTitle">Academic Community &amp; Open-Source Service</h3>
+          <ul class="clean-list">
+            <li data-i18n-html="edu.svc1"></li>
+            <li data-i18n-html="edu.svc2"></li>
+            <li data-i18n-html="edu.svc3"></li>
+          </ul>
+        </div>
+      </section>
+
+      <footer class="folio-footer">
+        <p data-i18n="footer.copy">Jingtang Chen — Updated December 2026</p>
+        <div class="footer-links">
+          <a href="mailto:jtchen_ai@163.com">Email</a>
+          <a href="https://github.com/jtchen-ai" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a href="https://orcid.org/0009-0003-5287-3671" target="_blank" rel="noopener noreferrer">ORCID</a>
+          <a href="https://grokcv.github.io/AdaScope/" target="_blank" rel="noopener noreferrer">AdaScope</a>
+        </div>
+      </footer>
+    </main>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="./assets/js/data.js"></script>
+  <script src="./assets/js/i18n.js"></script>
+  <script src="./assets/js/app.js"></script>
+</body>
+</html>
