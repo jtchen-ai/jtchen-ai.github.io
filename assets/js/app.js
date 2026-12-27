@@ -1,13 +1,9 @@
 /* ==========================================================================
-   Jingtang Chen — Personal Website Interactive Controller
-   Bilingual switching, publication filtering, BibTeX drawers, scroll-spy
+   Jingtang Chen — Interactive Controller (Light/Dark, EN/ZH, Filters, BibTeX)
    ========================================================================== */
 
 (function () {
-  const S = {
-    lang: "en",
-    pubFilter: "all"
-  };
+  const S = { lang: "en", pubFilter: "all" };
 
   function t(key) {
     const d = (window.I18N && window.I18N[S.lang]) || {};
@@ -56,26 +52,26 @@
       const role = zh ? p.roleZh : p.roleEn;
       const takeaway = zh ? p.takeawayZh : p.takeawayEn;
       const linksHtml = (p.links || []).map(lk =>
-        `<a href="${lk.url}" target="_blank" rel="noopener noreferrer" class="pub-link">${zh ? lk.labelZh : lk.labelEn}</a>`
+        `<a href="${lk.url}" target="_blank" rel="noopener noreferrer" class="pub-btn">${zh ? lk.labelZh : lk.labelEn}</a>`
       ).join("");
 
       return `
-        <article class="pub-item">
-          <div class="pub-top">
-            <span class="pub-venue ${p.accepted ? "pub-venue--accepted" : ""}">${venue}</span>
-            <span class="pub-role-badge">${role}</span>
+        <article class="pub-card">
+          <div class="pub-badges">
+            <span class="pub-badge ${p.accepted ? "pub-badge--accepted" : ""}">${venue}</span>
+            <span class="pub-badge ${p.firstAuthor ? "pub-badge--first" : "pub-badge--co"}">${role}</span>
           </div>
           <h3 class="pub-title">${p.title}</h3>
           <p class="pub-authors">${p.authorsHtml}</p>
           <p class="pub-takeaway">${takeaway}</p>
-          <div class="pub-links">
+          <div class="pub-actions">
             ${linksHtml}
-            <button type="button" class="bib-toggle" data-bib-id="${p.id}" aria-expanded="false">${t("pub.cite")}</button>
+            <button type="button" class="pub-btn" data-bib-id="${p.id}" aria-expanded="false">${t("pub.cite")}</button>
           </div>
           <div class="bib-drawer" id="bib-${p.id}" hidden>
-            <div class="bib-drawer-bar">
+            <div class="bib-bar">
               <span>${p.id}.bib</span>
-              <button type="button" class="bib-copy-btn" data-copy-bib="${p.id}">${t("pub.copy")}</button>
+              <button type="button" class="bib-copy" data-copy-bib="${p.id}">${t("pub.copy")}</button>
             </div>
             <pre class="bib-pre"><code>${p.bibtex.replace(/</g, "&lt;")}</code></pre>
           </div>
@@ -88,52 +84,63 @@
         const id = btn.getAttribute("data-bib-id");
         const drawer = document.getElementById(`bib-${id}`);
         if (!drawer) return;
-        const willOpen = drawer.hidden;
-        drawer.hidden = !willOpen;
-        btn.setAttribute("aria-expanded", String(willOpen));
+        const open = drawer.hidden;
+        drawer.hidden = !open;
+        btn.setAttribute("aria-expanded", String(open));
       });
     });
 
     list.querySelectorAll("[data-copy-bib]").forEach(btn => {
       btn.addEventListener("click", () => {
-        const id = btn.getAttribute("data-copy-bib");
-        const pub = window.PROFILE_DATA.publications.find(x => x.id === id);
+        const pub = window.PROFILE_DATA.publications.find(x => x.id === btn.getAttribute("data-copy-bib"));
         if (pub) copyText(pub.bibtex);
       });
     });
   }
 
-  function renderAwards() {
-    const el = document.getElementById("awardsLedger");
-    if (!el || !window.PROFILE_DATA) return;
+  function renderHonors() {
+    const featEl = document.getElementById("honorsFeatured");
+    const gridEl = document.getElementById("honorsGrid");
+    if (!featEl || !gridEl || !window.PROFILE_DATA) return;
     const zh = S.lang === "zh";
-    el.innerHTML = window.PROFILE_DATA.awards.map(a => {
-      const extra = a.linkUrl
-        ? `<a href="${a.linkUrl}" target="_blank" rel="noopener noreferrer" class="award-extra">${zh ? a.linkZh : a.linkEn}</a>`
-        : `<span class="award-extra"></span>`;
-      return `
-        <div class="award-row ${a.top ? "award-row--top" : ""}">
-          <div class="award-rank">${zh ? a.rankZh : a.rankEn}</div>
-          <div class="award-name">
-            ${zh ? a.nameZh : a.nameEn}
-            <span class="award-sub">${zh ? a.subZh : a.subEn}</span>
-          </div>
-          ${extra}
+    const top = window.PROFILE_DATA.awards.filter(a => a.top);
+    const rest = window.PROFILE_DATA.awards.filter(a => !a.top);
+
+    featEl.innerHTML = top.map(a => `
+      <article class="honor-top-card">
+        <div>
+          <span class="honor-rank-pill">${zh ? a.rankZh : a.rankEn}</span>
+          <h3 class="honor-title">${zh ? a.nameZh : a.nameEn}</h3>
+          <p class="honor-sub">${zh ? a.subZh : a.subEn}</p>
         </div>
-      `;
-    }).join("");
+        ${a.linkUrl ? `<div><a href="${a.linkUrl}" target="_blank" rel="noopener noreferrer" class="pub-btn">${zh ? a.linkZh : a.linkEn}</a></div>` : ""}
+      </article>
+    `).join("");
+
+    gridEl.innerHTML = rest.map(a => `
+      <div class="honor-item">
+        <div>
+          <span class="honor-item-name">${zh ? a.nameZh : a.nameEn}</span>
+          <span class="honor-item-sub">${zh ? a.subZh : a.subEn}</span>
+        </div>
+        <span class="honor-item-rank">${zh ? a.rankZh : a.rankEn}</span>
+      </div>
+    `).join("");
   }
 
   function renderSkills() {
-    const el = document.getElementById("skillsLedger");
+    const el = document.getElementById("skillsGrid");
     if (!el || !window.PROFILE_DATA) return;
     const zh = S.lang === "zh";
-    el.innerHTML = window.PROFILE_DATA.skills.map(sk => `
-      <div class="skill-row">
-        <div class="skill-cat">${zh ? sk.catZh : sk.catEn}</div>
-        <div class="skill-items">${zh ? sk.itemsZh : sk.itemsEn}</div>
-      </div>
-    `).join("");
+    el.innerHTML = window.PROFILE_DATA.skills.map(sk => {
+      const items = (zh ? sk.itemsZh : sk.itemsEn).split(zh ? "、" : ", ");
+      return `
+        <div class="skill-card">
+          <h4>${zh ? sk.catZh : sk.catEn}</h4>
+          <div class="skill-chips">${items.map(x => `<span class="skill-chip">${x.trim()}</span>`).join("")}</div>
+        </div>
+      `;
+    }).join("");
   }
 
   function applyI18n() {
@@ -156,7 +163,7 @@
     });
 
     renderPublications();
-    renderAwards();
+    renderHonors();
     renderSkills();
   }
 
@@ -173,6 +180,18 @@
       });
     });
 
+    // Light / Dark theme toggle
+    const themeBtn = document.getElementById("themeToggle");
+    if (themeBtn) {
+      themeBtn.addEventListener("click", () => {
+        const cur = document.documentElement.getAttribute("data-theme") || "light";
+        const next = cur === "dark" ? "light" : "dark";
+        document.documentElement.setAttribute("data-theme", next);
+        localStorage.setItem("jtchen_theme", next);
+      });
+    }
+
+    // Publication filter pills
     document.querySelectorAll("#pubFilters [data-pub-filter]").forEach(btn => {
       btn.addEventListener("click", () => {
         S.pubFilter = btn.getAttribute("data-pub-filter");
@@ -200,19 +219,19 @@
       }));
     }
 
-    // Quiet vertical left-rail scroll spy
-    const ids = ["about", "bosch", "nankai", "publications", "competitions", "education"];
-    const sections = ids.map(id => document.getElementById(id)).filter(Boolean);
-    const links = document.querySelectorAll(".rail-link[data-nav]");
-    if ("IntersectionObserver" in window && sections.length) {
+    // Top nav scroll-spy
+    const ids = ["about", "bosch", "research", "publications", "honors", "background"];
+    const secs = ids.map(id => document.getElementById(id)).filter(Boolean);
+    const links = document.querySelectorAll(".nav-link[data-nav]");
+    if ("IntersectionObserver" in window && secs.length) {
       const io = new IntersectionObserver(entries => {
         entries.forEach(ent => {
           if (ent.isIntersecting) {
             links.forEach(l => l.classList.toggle("is-active", l.getAttribute("data-nav") === ent.target.id));
           }
         });
-      }, { rootMargin: "-20% 0px -65% 0px" });
-      sections.forEach(sec => io.observe(sec));
+      }, { rootMargin: "-25% 0px -65% 0px" });
+      secs.forEach(sec => io.observe(sec));
     }
 
     applyI18n();
