@@ -20,14 +20,32 @@ subtitle:
 default_visible: 5
 
 items:
+  - date: "2026.12"
+    tag:
+      en: "HKU Offer"
+      zh: "港大 Offer"
+    color: "amber"
+    text:
+      en: "Received a conditional offer of admission from **The University of Hong Kong (HKU)** for a full-time taught postgraduate programme commencing in September 2027!"
+      zh: "收到**香港大学（The University of Hong Kong, HKU）**2027 秋季全日制硕士项目录取 Offer！"
+
+  - date: "2026.10"
+    tag:
+      en: "IELTS 6.5"
+      zh: "雅思上岸"
+    color: "emerald"
+    text:
+      en: "Achieved **IELTS 6.5** while balancing full-time AI research internship work in Shanghai — crossing a key milestone for graduate applications!"
+      zh: "在上海全职实习期间同步备考，顺利取得 **雅思（IELTS）6.5** 成绩，完成研究生申请语言关！"
+
   - date: "2026.07"
     tag:
-      en: "Internship"
-      zh: "实习"
+      en: "Bosch Offer"
+      zh: "大厂实习"
     color: "blue"
     text:
-      en: "Joined **Bosch Corporate Research / BCAI (Shanghai RBCN)** as an AI Research & Strategy Intern, working on map-free autonomous parking VLA harnesses and real-time multi-agent cockpit systems."
-      zh: "加入**博世中央研究院 / 博世人工智能中心（上海 RBCN / BCAI）**担任智驾研发实习生，聚焦无先验地图泊车 VLA Harness 与智能座舱多智能体交互系统。"
+      en: "Received the AI Research & Strategy Intern offer and joined **Bosch Corporate Research / BCAI (Shanghai RBCN)** (Fortune Global 100), working on map-free autonomous parking VLA harnesses and real-time multi-agent cockpit systems."
+      zh: "斩获世界 100 强大厂算法岗实习 Offer，正式加入**博世中央研究院 / 博世人工智能中心（上海 RBCN / BCAI）**，聚焦无先验地图泊车 VLA Harness 与智能座舱多智能体交互系统研发。"
 
   - date: "2026.07"
     tag:

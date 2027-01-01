@@ -14,8 +14,8 @@ window.SITE_CONTENT = {
       "url": "https://jtchen-ai.github.io/",
       "og_image": "https://jtchen-ai.github.io/assets/img/adascope-preview.webp",
       "footer_note": {
-        "en": "Jingtang Chen (陈竟镗) · Updated December 2026",
-        "zh": "陈竟镗 (Jingtang Chen) · 更新于 2026 年 12 月"
+        "en": "Jingtang Chen (陈竟镗) · Updated January 2027",
+        "zh": "陈竟镗 (Jingtang Chen) · 更新于 2027 年 1 月"
       },
       "footer_links": [
         {
@@ -178,15 +178,39 @@ window.SITE_CONTENT = {
     "default_visible": 5,
     "items": [
       {
+        "date": "2026.12",
+        "tag": {
+          "en": "HKU Offer",
+          "zh": "港大 Offer"
+        },
+        "color": "amber",
+        "text": {
+          "en": "Received a conditional offer of admission from <strong>The University of Hong Kong (HKU)</strong> for a full-time taught postgraduate programme commencing in September 2027!",
+          "zh": "收到<strong>香港大学（The University of Hong Kong, HKU）</strong>2027 秋季全日制硕士项目录取 Offer！"
+        }
+      },
+      {
+        "date": "2026.10",
+        "tag": {
+          "en": "IELTS 6.5",
+          "zh": "雅思上岸"
+        },
+        "color": "emerald",
+        "text": {
+          "en": "Achieved <strong>IELTS 6.5</strong> while balancing full-time AI research internship work in Shanghai — crossing a key milestone for graduate applications!",
+          "zh": "在上海全职实习期间同步备考，顺利取得 <strong>雅思（IELTS）6.5</strong> 成绩，完成研究生申请语言关！"
+        }
+      },
+      {
         "date": "2026.07",
         "tag": {
-          "en": "Internship",
-          "zh": "实习"
+          "en": "Bosch Offer",
+          "zh": "大厂实习"
         },
         "color": "blue",
         "text": {
-          "en": "Joined <strong>Bosch Corporate Research / BCAI (Shanghai RBCN)</strong> as an AI Research &amp; Strategy Intern, working on map-free autonomous parking VLA harnesses and real-time multi-agent cockpit systems.",
-          "zh": "加入<strong>博世中央研究院 / 博世人工智能中心（上海 RBCN / BCAI）</strong>担任智驾研发实习生，聚焦无先验地图泊车 VLA Harness 与智能座舱多智能体交互系统。"
+          "en": "Received the AI Research &amp; Strategy Intern offer and joined <strong>Bosch Corporate Research / BCAI (Shanghai RBCN)</strong> (Fortune Global 100), working on map-free autonomous parking VLA harnesses and real-time multi-agent cockpit systems.",
+          "zh": "斩获世界 100 强大厂算法岗实习 Offer，正式加入<strong>博世中央研究院 / 博世人工智能中心（上海 RBCN / BCAI）</strong>，聚焦无先验地图泊车 VLA Harness 与智能座舱多智能体交互系统研发。"
         }
       },
       {
